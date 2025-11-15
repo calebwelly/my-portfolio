@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ononogbo Caleb - Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Ononogbo Caleb</h1>
+<p>AI Data Annotator • Online Data Analyst • Creative Designer</p>
+</header>
+
+
+<section>
+<h2>About Me</h2>
+<p>Skilled AI Data Annotator and Creative Designer with experience in labeling images, text, audio, and video for ML projects. Proficient in LabelImg, CVAT, Excel, and Figma.</p>
+</section>
+
+
+<section>
+<h2>Experience</h2>
+<ul>
+<li><b>Scale AI — Data Annotator (2023–2025)</b>: Labeled large-scale datasets using CVAT, Labelbox, and Excel.</li>
+<li><b>Upwork — Freelance Data Annotator (2021–Present)</b>: Delivered high-quality datasets for AI/ML projects.</li>
+</ul>
+</section>
+
+
+<section>
+<h2>Education</h2>
+<p><b>M.Sc. Computer Science (AI & Expert Systems)</b><br>University of Benin (2022–2024)</p>
+</section>
+
+
+<section>
+<h2>Skills</h2>
+<ul>
+<li>Data Annotation (Image, Text, Audio, Video)</li>
+<li>AI Tools: LabelImg, CVAT, Excel</li>
+<li>UI/UX, Motion Graphics, Figma</li>
+<li>Dataset Validation & Quality Assurance</li>
+</ul>
+</section>
+
+
+<section>
+<a href="resume.pdf" download>Download Resume</a>
+</section>
+
+
+<footer>
+<p>© 2025 Ononogbo Caleb</p>
+</footer>
+</body>
+</html>
